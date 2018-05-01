@@ -3,5 +3,6 @@ This query provides the total number of shares outstanding for all instruments l
 ```sql
 select SUM(SharesOutstanding), year(AsOfDate) Year
 from ms_anz_prc_mktcap
-group by Year;
+group by Year
+order by Year asc
 ```
