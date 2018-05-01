@@ -38,3 +38,13 @@ from si_au_prc_eod
 where Date between '2015-06-01' and '2016-06-30'
 group by Date
 ```
+
+This query provides the total number of listed shares outstanding for all instruments listed on the ASX on each day between 2015-06-01 and 2016-06-30.
+
+```sql
+select SUM(Listedshares), Date
+from si_au_prc_eod 
+where Date between '2015-06-01' and '2016-06-30'
+group by Date
+```
+
